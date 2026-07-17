@@ -31,10 +31,10 @@
               <p style="text-align:center">
                 <name>Vihang Patil</name>
               </p>
-              <p>Hi, I am Vihang Patil an Applied Scientist at Amazon. I work in the team RUFUS (chatbot for shopping). 
+              <p>Hi, I am Vihang Patil, a scientist at AGI, Amazon, where I work on building multi-modal foundation models. Previously at Amazon, I worked on post-training (inference-time search + RL) for domain-specific code generation models. I was also part of the RUFUS post-training for a brief period.
                 <br>
                 <br>
-                My current research interest is in 1) aligning large language models (LLMs) with human preferences, particularly through the use of reinforcement learning. 2) Sub-quadratic architectures for generative models.
+                My current research interest is in 1) improving frontier LLMs using reinforcement learning. 2) Sub-quadratic architectures for generative models. 3) Societal implications of Super-Human and Super Intelligence.
                 <br>
                 <br>
                 Previously, I was a Ph.D. student under <a href="https://scholar.google.at/citations?user=tvUH3WMAAAAJ&hl=en">Prof. Sepp Hochreiter</a> at <a href="https://ml-jku.github.io/">Institute for Machine Learning, Linz</a>. 
@@ -58,6 +58,8 @@
           <td style="padding:20px;width:100%;vertical-align:middle">
             <heading>News/Updates</heading>
             <ul>
+              <li>New pre print on arxiv: <a href="https://arxiv.org/abs/2606.26453">Optimizing CUDA like a Human: Micro-Profiling Tools as Expert Surrogates for LLM-Based GPU Kernel Optimization</a></li>
+              <li><a href="https://arxiv.org/abs/2602.05539">Paper</a> accepted at TMLR</li>
               <li><a href="https://arxiv.org/abs/2410.22391">Paper</a> accepted at ICML 2025</li>
               <li><a href="https://arxiv.org/abs/2410.07071">Paper</a> accepted at COLLAS 2025</li>
               <li>Joined Amazon's Team RUFUS!</li>
@@ -81,6 +83,59 @@
         </tr>
       </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src='images/kernelpro.png' width="160">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2606.26453">
+            <papertitle>Optimizing CUDA like a Human: Micro-Profiling Tools as Expert Surrogates for LLM-Based GPU Kernel Optimization</papertitle>
+          </a>
+          <br>
+          Jiading Gai,
+          Shuai Zhang,
+          Kaj Bostrom,
+          Jin Huang,
+          <strong>Vihang Patil</strong>,
+          Haoyang Fang,
+          Bernie Wang,
+          Huzefa Rangwala,
+          George Karypis
+          <br>
+        <em>Under Review</em>
+          <br>
+          <a href="https://arxiv.org/pdf/2606.26453">pdf</a>
+          <p></p>
+          <p>We introduce KernelPro, a closed-loop multi-agent system that automatically generates, profiles, and iteratively optimizes GPU kernel code. It encodes expert heuristics as pluggable micro-profiling tools that turn raw hardware metrics into natural language guidance, and uses a domain-adapted Monte Carlo Tree Search over the CUTLASS/CuTe codebase. On KernelBench it achieves geometric mean speedups of 2.42x, 4.69x, and 5.30x across Levels 1/2/3, and is the first CUDA kernel coding agent to also optimize energy efficiency.
+          </p>
+        </td>
+          </tr>
+
+          <tr>
+            <td style="padding:20px;width:25%;vertical-align:middle">
+              <img src='images/flowsteer.png' width="160">
+            </td>
+            <td style="padding:20px;width:75%;vertical-align:middle">
+          <a href="https://arxiv.org/abs/2602.05539">
+            <papertitle>Steering Large Reasoning Models towards Concise Reasoning via Flow Matching</papertitle>
+          </a>
+          <br>
+          Yawei Li,
+          Benjamin Bergner,
+          Yinghan Zhao,
+          <strong>Vihang Patil</strong>,
+          Bei Chen,
+          Cheng Wang
+          <br>
+        <em>Transactions on Machine Learning Research (TMLR)</em>, 2026
+          <br>
+          <a href="https://arxiv.org/pdf/2602.05539">pdf</a>
+          <p></p>
+          <p>We propose FlowSteer, a nonlinear steering method that goes beyond uniform linear shifts to steer Large Reasoning Models towards concise reasoning. It learns a full transformation between the distributions of verbose and concise reasoning, trained via Flow Matching as a velocity field, enabling input-dependent control over the model's reasoning process. Across multiple reasoning benchmarks, FlowSteer shows strong task performance and token efficiency relative to leading inference-time baselines.
+          </p>
+        </td>
+          </tr>
 
           <tr>
             <td style="padding:20px;width:25%;vertical-align:middle">
@@ -126,7 +181,7 @@
           <a href="https://scholar.google.ca/citations?user=6nKHDKYAAAAJ&hl=en">Razvan Pascanu</a>,
           <a href="https://scholar.google.at/citations?user=tvUH3WMAAAAJ&hl=en">Sepp Hochreiter</a>
           <br>
-      <em>Under Review</em>
+      <em>Conference on Lifelong Learning (COLLAS)</em>, 2025
           <br>
           <a href="https://arxiv.org/pdf/2410.07071">pdf</a>
           <p></p>
